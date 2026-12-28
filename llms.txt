@@ -15,6 +15,11 @@
 - [Comparatif : carte, virement, espèces ou TapTap Send (Pix) au Brésil](https://pixbresil.com/blog/comparatif-paiement-bresil-carte-virement-pix-taptapsend.html): Comparaison objective des moyens de paiement et de transfert vers le Brésil selon le délai, la disponibilité et la transparence des frais.
 - [Clé Pix (Chave Pix) : CPF, téléphone, e-mail ou clé aléatoire](https://pixbresil.com/blog/cle-pix-chave-pix-cpf-telephone-email-aleatoire.html): Comparatif des 4 types de clés Pix (5 par compte particulier, 20 entreprise), portabilité, Pix Copia e Cola et infos nécessaires pour TapTap Send.
 - [Sécurité Pix au Brésil : plafonds nocturnes, arnaques et recours MED](https://pixbresil.com/blog/securite-pix-bresil-arnaques-plafonds-nocturnes-med.html): Règles officielles de la BCB sur le mécanisme MED (délai de 80 jours), plafonds nocturnes et réflexes anti-arnaque.
+- [Obtenir un CPF brésilien en tant qu'étranger ou non-résident](https://pixbresil.com/blog/obtenir-cpf-bresilien-etranger-non-resident.html): Procédure officielle gratuite via la Receita Federal (FCPF) et e-Consular, pièces requises et rôle du CPF pour Pix.
+- [IOF au Brésil, taux de change EUR/BRL et frais cachés](https://pixbresil.com/blog/iof-taux-change-eur-brl-frais-caches-bresil.html): Taux officiels IOF (3,5 % / 1,1 %), marge de change et conversion dynamique DCC pour évaluer le coût réel.
+- [Payer un hôtel, une location, un loyer ou un prestataire au Brésil via Pix](https://pixbresil.com/blog/payer-airbnb-hotel-loyer-prestataire-bresil-pix.html): Cas d'usage, précautions anti-arnaque (hors Airbnb/Booking) et envois EUR vers Pix.
+- [QR Code Pix statique vs dynamique et Pix Copia e Cola](https://pixbresil.com/blog/qr-code-pix-statique-dynamique-copia-e-cola.html): Différences entre QR Code statique/dynamique, mode d'emploi Copia e Cola et solution depuis la France.
+- [Pix Automático et Pix por Aproximação](https://pixbresil.com/blog/pix-automatico-nouveautes-bcb-abonnements-bresil.html): Évolutions officielles de la BCB pour les abonnements récurrents et le paiement sans contact NFC.
 
 ## Mention d'indépendance
 Ce site n'est affilié ni à la Banque centrale du Brésil (BCB) ni à TapTap Send. Le code `BENOIT1123` est un code de parrainage soumis aux conditions en vigueur dans l'application TapTap Send.
