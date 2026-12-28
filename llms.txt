@@ -13,6 +13,8 @@
 - [Payer avec Pix au Brésil en tant que touriste ou étranger](https://pixbresil.com/blog/payer-avec-pix-bresil-touriste-etranger.html): Prérequis CPF et compte bancaire local, limites nocturnes et alternatives concrètes pour les voyageurs francophones.
 - [Envoyer de l'argent de la France vers un compte Pix au Brésil](https://pixbresil.com/blog/envoyer-argent-europe-vers-pix-bresil.html): Informations nécessaires (nom, CPF, clé Pix), frais fixes par palier TapTap Send en euros, taux de change et erreurs à éviter.
 - [Comparatif : carte, virement, espèces ou TapTap Send (Pix) au Brésil](https://pixbresil.com/blog/comparatif-paiement-bresil-carte-virement-pix-taptapsend.html): Comparaison objective des moyens de paiement et de transfert vers le Brésil selon le délai, la disponibilité et la transparence des frais.
+- [Clé Pix (Chave Pix) : CPF, téléphone, e-mail ou clé aléatoire](https://pixbresil.com/blog/cle-pix-chave-pix-cpf-telephone-email-aleatoire.html): Comparatif des 4 types de clés Pix (5 par compte particulier, 20 entreprise), portabilité, Pix Copia e Cola et infos nécessaires pour TapTap Send.
+- [Sécurité Pix au Brésil : plafonds nocturnes, arnaques et recours MED](https://pixbresil.com/blog/securite-pix-bresil-arnaques-plafonds-nocturnes-med.html): Règles officielles de la BCB sur le mécanisme MED (délai de 80 jours), plafonds nocturnes et réflexes anti-arnaque.
 
 ## Mention d'indépendance
 Ce site n'est affilié ni à la Banque centrale du Brésil (BCB) ni à TapTap Send. Le code `BENOIT1123` est un code de parrainage soumis aux conditions en vigueur dans l'application TapTap Send.
