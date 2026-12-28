@@ -1,0 +1,18 @@
+# Pix Brésil (pixbresil.com)
+
+> Guide indépendant en français sur le système de paiement instantané Pix au Brésil et les transferts d'argent depuis la France et l'Europe vers un compte Pix brésilien.
+
+## Pages principales
+- [Accueil](https://pixbresil.com/): Présentation de Pix, des transferts EUR vers BRL et du code de parrainage TapTap Send `BENOIT1123`.
+- [Fonctionnement de Pix](https://pixbresil.com/fonctionnement-pix.html): Origine (Banque centrale du Brésil, novembre 2020), types de clés Pix (CPF/CNPJ, téléphone, e-mail, clé aléatoire), plafonds et disponibilité 24h/24.
+- [Avis TapTap Send & Code Promo BENOIT1123](https://pixbresil.com/taptapsend-code-promo.html): Présentation de TapTap Send pour les envois EUR vers Pix (BRL), grille tarifaire indicative vérifiée, conditions du code de parrainage `BENOIT1123` (nouveaux utilisateurs uniquement, à saisir avant le premier transfert) et transparence.
+- [Tutoriel pas-à-pas](https://pixbresil.com/tutoriel.html): Étapes détaillées pour envoyer de l'argent vers une clé Pix brésilienne avec TapTap Send.
+
+## Guides et articles de blog
+- [Blog Pix Brésil](https://pixbresil.com/blog.html): Tous les guides pratiques sur Pix, les paiements au Brésil et les transferts internationaux.
+- [Payer avec Pix au Brésil en tant que touriste ou étranger](https://pixbresil.com/blog/payer-avec-pix-bresil-touriste-etranger.html): Prérequis CPF et compte bancaire local, limites nocturnes et alternatives concrètes pour les voyageurs francophones.
+- [Envoyer de l'argent de la France vers un compte Pix au Brésil](https://pixbresil.com/blog/envoyer-argent-europe-vers-pix-bresil.html): Informations nécessaires (nom, CPF, clé Pix), frais fixes par palier TapTap Send en euros, taux de change et erreurs à éviter.
+- [Comparatif : carte, virement, espèces ou TapTap Send (Pix) au Brésil](https://pixbresil.com/blog/comparatif-paiement-bresil-carte-virement-pix-taptapsend.html): Comparaison objective des moyens de paiement et de transfert vers le Brésil selon le délai, la disponibilité et la transparence des frais.
+
+## Mention d'indépendance
+Ce site n'est affilié ni à la Banque centrale du Brésil (BCB) ni à TapTap Send. Le code `BENOIT1123` est un code de parrainage soumis aux conditions en vigueur dans l'application TapTap Send.
